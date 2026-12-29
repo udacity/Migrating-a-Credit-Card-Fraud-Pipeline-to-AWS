@@ -18,16 +18,18 @@ Your task is to migrate this pipeline to AWS Cloud, ensuring improved security, 
 Follow the steps below to make modifications to the code on your local machine:
 
 1. Clone the project repo 
-2. Make the necessary modifications to the code where "#TODO"s have been provided
-3. Upload the appropriate code to your AWS environment
-4. Deploy and configure your selected AWS services
-5. Complete the project template with your rationale, screenshots, and workflow explanation
+2. Download the Credit Card Fraud Detection dataset [creditcard.csv](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud?resource=download) from Kaggle. To run the training script locally, place the file in the `starter/data` folder and keep the name `creditcard.csv`
+3. Make the necessary modifications to the code where "#TODO"s have been provided
+4. Upload the appropriate code to your AWS environment
+5. Deploy and configure your selected AWS services
+6. Complete the project template with your rationale, screenshots, and workflow explanation
 
 ### Dependencies
 
 ```
-Python 3.9
-PySpark 3.3.1
+Python 3.11 for model training (matches AWS Glue 5.1)
+Python 3.15 for the Lambda function
+PySpark 3.5.6
 FastAPI 0.89.1
 Joblib 1.2.0
 Pipenv 2022.10.4
@@ -41,7 +43,7 @@ We highly recommend completing the project work in AWS Cloud9.
    - ```pip install pipenv```
    - ```pipenv shell```
 3. Install the necessary dependencies using pipenv in each project directory
-   - ```pipenv install pyspark fastapi joblib```
+   - ```pipenv install```
    - Note: the directories are meant to be standalone pipenv environments, so you can run ```pipenv shell``` in each directory to activate the environment.
 4. You can run starter scripts locally while developing using the following command:
    - ```pipenv run python <app_name>.py```
