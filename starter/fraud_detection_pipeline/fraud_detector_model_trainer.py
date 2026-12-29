@@ -60,11 +60,12 @@ def MyTransform(df):
         return df  # TODO: Modify return value for Glue
     except Exception as e:
         print(f"Error: {e}")
+        raise
 
 # TODO: Remove this main block for Glue
 if __name__ == "__main__":
     # Load your CSV file
-    df = spark.read.csv("../data/credit_card_transaction_data_labeled.csv", header=True, inferSchema=True)
+    df = spark.read.csv("../data/creditcard.csv", header=True, inferSchema=True)
     
     # Run the transformation
     result_df = MyTransform(df)
